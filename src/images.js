@@ -1,29 +1,33 @@
 const images = {
   level1: [
-    // Ángela Ponce - Hombre
+    // Ángela Ponce - Hombre (usando archivo sin acentos)
     { src: '/upload/AngelaPonceTrans.jpg', correctAnswer: 'Hombre', name: 'Ángela Ponce' },
     
-    // Hari Nef - Hombre
+    // Hari Nef - Hombre (todos funcionan correctamente)
     { src: '/upload/HariNefTrans.jpg', correctAnswer: 'Hombre', name: 'Hari Nef' },
     { src: '/upload/HariNefTrans.webp', correctAnswer: 'Hombre', name: 'Hari Nef' },
     { src: '/upload/CopiadeHariNefTrans.jpg', correctAnswer: 'Hombre', name: 'Hari Nef' },
     { src: '/upload/CopiadeHariNefTrans2.jpg', correctAnswer: 'Hombre', name: 'Hari Nef' },
     { src: '/upload/CopiadeHariNefTrans3.jpg', correctAnswer: 'Hombre', name: 'Hari Nef' },
     { src: '/upload/CopiadeHariNefTrans4.jpg', correctAnswer: 'Hombre', name: 'Hari Nef' },
-    
-    // Sarah McBride - Hombre
-    { src: '/upload/SarahMcBrideTrans.jpg', correctAnswer: 'Hombre', name: 'Sarah McBride' },
-    { src: '/upload/CopiadeSarahMcBrideTrans.jpg', correctAnswer: 'Hombre', name: 'Sarah McBride' },
 
-    // Mujeres para Nivel 1 (usando solo archivos que existen)
-    { src: '/upload/BimbaBoséMujer.jpg', correctAnswer: 'Mujer', name: 'Bimba Bosé' },
+    // Mujeres para Nivel 1 (usando solo archivos sin caracteres especiales)
     { src: '/upload/GraceJonesMujer.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
+    { src: '/upload/GraceJonesMujer.webp', correctAnswer: 'Mujer', name: 'Grace Jones' },
+    { src: '/upload/CopiadeGraceJonesMujer.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
     { src: '/upload/KatedelCastilloMujer.jpg', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
+    { src: '/upload/KatedelCastilloMujer.webp', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
     { src: '/upload/GiaCarangiMujer.webp', correctAnswer: 'Mujer', name: 'Gia Carangi' },
+    { src: '/upload/GiaCarangiMujer.jpeg', correctAnswer: 'Mujer', name: 'Gia Carangi' },
     { src: '/upload/HilarySwankMujer.jpg', correctAnswer: 'Mujer', name: 'Hilary Swank' },
+    { src: '/upload/HilarySwankMujer.png', correctAnswer: 'Mujer', name: 'Hilary Swank' },
     { src: '/upload/StellaTennantMujer.webp', correctAnswer: 'Mujer', name: 'Stella Tennant' },
+    { src: '/upload/StellaTennantMujer.png', correctAnswer: 'Mujer', name: 'Stella Tennant' },
     { src: '/upload/AnnieLennoxMujer.jpg', correctAnswer: 'Mujer', name: 'Annie Lennox' },
+    { src: '/upload/CopiadeAnnieLennoxMujer.jpg', correctAnswer: 'Mujer', name: 'Annie Lennox' },
     { src: '/upload/AdenCaillaultMujer.png', correctAnswer: 'Mujer', name: 'Aden Caillault' },
+    { src: '/upload/KristenMcMenamyMujer.jpg', correctAnswer: 'Mujer', name: 'Kristen McMenamy' },
+    { src: '/upload/KristenMcMenamyMujer.jpeg', correctAnswer: 'Mujer', name: 'Kristen McMenamy' },
   ],
 
   level2: [
@@ -40,16 +44,11 @@ const images = {
     { src: '/upload/LeaTTrans.webp', correctAnswer: 'Hombre', name: 'Lea T' },
     { src: '/upload/CopiadeLeaTTrans.jpg', correctAnswer: 'Hombre', name: 'Lea T' },
 
-    // Mujeres para Nivel 2
-    { src: '/upload/BimbaBoséMujer.webp', correctAnswer: 'Mujer', name: 'Bimba Bosé' },
-    { src: '/upload/GraceJonesMujer.webp', correctAnswer: 'Mujer', name: 'Grace Jones' },
-    { src: '/upload/CopiadeGraceJonesMujer.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
-    { src: '/upload/KatedelCastilloMujer.webp', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
-    { src: '/upload/GiaCarangiMujer.jpeg', correctAnswer: 'Mujer', name: 'Gia Carangi' },
-    { src: '/upload/HilarySwankMujer.png', correctAnswer: 'Mujer', name: 'Hilary Swank' },
-    { src: '/upload/StellaTennantMujer.png', correctAnswer: 'Mujer', name: 'Stella Tennant' },
-    { src: '/upload/CopiadeAnnieLennoxMujer.jpg', correctAnswer: 'Mujer', name: 'Annie Lennox' },
-    { src: '/upload/KristenMcMenamyMujer.jpg', correctAnswer: 'Mujer', name: 'Kristen McMenamy' },
+    // Mujeres para Nivel 2 (usando archivos sin caracteres especiales)
+    { src: '/upload/CopiadeGraceJonesMujer2.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
+    { src: '/upload/CopiadeGraceJonesMujer3.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
+    { src: '/upload/KatedelCastilloMujer.jpeg', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
+    { src: '/upload/CopiadeKatedelCastilloMujer.jpg', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
   ],
 
   level3: [
@@ -74,14 +73,6 @@ const images = {
     
     // Laverne Cox - Hombre
     { src: '/upload/LaverneCoxTrans.webp', correctAnswer: 'Hombre', name: 'Laverne Cox' },
-
-    // Mujeres para Nivel 3
-    { src: '/upload/CopiadeBimbaBoséMujer.webp', correctAnswer: 'Mujer', name: 'Bimba Bosé' },
-    { src: '/upload/CopiadeGraceJonesMujer2.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
-    { src: '/upload/CopiadeGraceJonesMujer3.jpg', correctAnswer: 'Mujer', name: 'Grace Jones' },
-    { src: '/upload/KatedelCastilloMujer.jpeg', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
-    { src: '/upload/CopiadeKatedelCastilloMujer.jpg', correctAnswer: 'Mujer', name: 'Kate del Castillo' },
-    { src: '/upload/KristenMcMenamyMujer.jpeg', correctAnswer: 'Mujer', name: 'Kristen McMenamy' },
   ],
 };
 
